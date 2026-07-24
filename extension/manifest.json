@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "HF Model Guard",
+  "version": "0.1.0",
+  "description": "Safety indicator banner for Hugging Face model pages.",
+  "permissions": ["activeTab", "storage"],
+  "host_permissions": [
+    "https://huggingface.co/*",
+    "http://localhost:8000/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "icons": {
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://huggingface.co/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

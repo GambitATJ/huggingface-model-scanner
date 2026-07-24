@@ -1,0 +1,74 @@
+#hf-model-guard-banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2147483647;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0 16px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  color: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.20);
+  transition: min-height 0.2s ease;
+}
+
+#hf-model-guard-banner .hf-mg-label {
+  font-weight: 700;
+}
+
+#hf-model-guard-banner .hf-mg-repo {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  opacity: 0.90;
+  font-size: 13px;
+}
+
+/* Toggle button for collapsible findings */
+#hf-model-guard-banner .hf-mg-toggle {
+  cursor: pointer;
+  margin-left: auto;
+  opacity: 0.85;
+  font-size: 12px;
+  padding: 2px 8px;
+  border: 1px solid rgba(255,255,255,0.4);
+  border-radius: 4px;
+  user-select: none;
+  white-space: nowrap;
+  transition: opacity 0.15s;
+}
+#hf-model-guard-banner .hf-mg-toggle:hover { opacity: 1; }
+
+/* Findings list — hidden by default, shown when .hf-mg-open is toggled on */
+#hf-model-guard-banner .hf-mg-findings {
+  display: none;
+  width: 100%;
+  margin: 0;
+  padding: 6px 0 8px 0;
+  list-style: none;
+  font-size: 12px;
+  line-height: 1.5;
+  border-top: 1px solid rgba(255,255,255,0.2);
+}
+#hf-model-guard-banner .hf-mg-findings.hf-mg-open {
+  display: block;
+}
+
+#hf-model-guard-banner .hf-mg-finding {
+  padding: 2px 4px;
+  opacity: 0.92;
+}
+
+/* Per-severity row tint inside the findings list */
+#hf-model-guard-banner .hf-mg-finding.hf-mg-sev-dangerous {
+  font-weight: 600;
+}
+
+/* Banner state colours */
+#hf-model-guard-banner.hf-mg-safe      { background: #15803d; }
+#hf-model-guard-banner.hf-mg-caution   { background: #b45309; }
+#hf-model-guard-banner.hf-mg-dangerous { background: #b91c1c; }
+#hf-model-guard-banner.hf-mg-scanning  { background: #475569; }

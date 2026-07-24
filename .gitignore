@@ -1,0 +1,25 @@
+# Calibration model downloads (large binary files, download via calibrate_entropy.py)
+calibration_models/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# pytest cache
+.pytest_cache/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Editor files
+.idea/
+.vscode/
+*.swp
